@@ -108,6 +108,52 @@
             border-radius: 10px;
         }
 
+        .faq-section {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .faq h2 {
+            font-size: 1.8em;
+            color: #0088ca;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .faq-item {
+            margin-bottom: 15px;
+        }
+
+        .faq-question {
+            width: 100%;
+            background-color: #0088ca;
+            color: white; 
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+            font-size: 1.2em;
+            text-align: left;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .faq-question:hover {
+            background-color: #006da1;
+        }
+
+        .faq-answer {
+            display: none; /* Initially hidden */
+            padding: 10px;
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-top: 5px;
+            font-size: 1em;
+        }
+
         footer {
             text-align: center;
             padding: 10px;
@@ -180,6 +226,32 @@
         <iframe allow="microphone;"src="https://console.dialogflow.com/api-client/demo/embedded/9943b494-8f32-4b9d-b40b-d0c29b952281"></iframe>
     </div> 
 
+    <!-- FAQ Section -->
+    <div class="faq-section container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+            <div class="faq-item">
+                <button class="faq-question">What is the best way to check event availability?</button>
+                <div class="faq-answer">
+                    <p>You can check the calendar above for available dates. Green means available, yellow is tentative, and red is already confirmed.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">How do I register for an event?</button>
+                <div class="faq-answer">
+                    <p>Simply fill out the form provided above, and your event will be registered. Remember to refresh the page to see it reflected on the calendar.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Can I update or cancel an event?</button>
+                <div class="faq-answer">
+                    <p>Yes, please contact us directly through the chatbot or our contact page for any changes or cancellations.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
 <footer>
     <p>&copy; 2024 College Park Aviation Museum. All Rights Reserved.</p>
 </footer>
@@ -193,6 +265,23 @@
             chatbot.style.display = "none"; 
         }
     }
+</script>
+<script>
+    // FAQ Dropdown Functionality
+    const faqQuestions = document.querySelectorAll(".faq-question");
+
+    faqQuestions.forEach((question) => {
+        question.addEventListener("click", () => {
+            const answer = question.nextElementSibling;
+
+            // Toggle the display of the answer
+            if (answer.style.display === "block") {
+                answer.style.display = "none";
+            } else {
+                answer.style.display = "block";
+            }
+        });
+    });
 </script>
 </body>
 </html>
