@@ -70,6 +70,40 @@
             margin-bottom: 30px;
         }
 
+        /* FAQ Styles */
+        .faq-section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+            background: #0078D7;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 5px;
+        }
+        .faq-question:hover {
+            background: #005fa3;
+        }
+        .faq-question .arrow {
+            font-size: 18px;
+        }
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+        }
+
         /* Chatbot Button */
         .chatbot-button {
             position: fixed;
@@ -106,52 +140,6 @@
             height: 100%;
             border: none;
             border-radius: 10px;
-        }
-
-        .faq-section {
-            margin-top: 30px;
-            padding: 20px;
-            background-color: #f9f9f9;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        .faq h2 {
-            font-size: 1.8em;
-            color: #0088ca;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-
-        .faq-item {
-            margin-bottom: 15px;
-        }
-
-        .faq-question {
-            width: 100%;
-            background-color: #0088ca;
-            color: white; 
-            border: none;
-            border-radius: 5px;
-            padding: 10px;
-            font-size: 1.2em;
-            text-align: left;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
-
-        .faq-question:hover {
-            background-color: #006da1;
-        }
-
-        .faq-answer {
-            display: none; /* Initially hidden */
-            padding: 10px;
-            background-color: #ffffff;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-            margin-top: 5px;
-            font-size: 1em;
         }
 
         footer {
@@ -226,32 +214,99 @@
         <iframe allow="microphone;"src="https://console.dialogflow.com/api-client/demo/embedded/9943b494-8f32-4b9d-b40b-d0c29b952281"></iframe>
     </div> 
 
-    <!-- FAQ Section -->
-    <div class="faq-section container">
+    <!--FAQ-->
+    <div class="faq-section">
         <h2>Frequently Asked Questions</h2>
-        <div class="faq">
-            <div class="faq-item">
-                <button class="faq-question">What is the best way to check event availability?</button>
-                <div class="faq-answer">
-                    <p>You can check the calendar above for available dates. Green means available, yellow is tentative, and red is already confirmed.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">How do I register for an event?</button>
-                <div class="faq-answer">
-                    <p>Simply fill out the form provided above, and your event will be registered. Remember to refresh the page to see it reflected on the calendar.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">Can I update or cancel an event?</button>
-                <div class="faq-answer">
-                    <p>Yes, please contact us directly through the chatbot or our contact page for any changes or cancellations.</p>
-                </div>
+    
+        <!-- FAQ Items -->
+        <div class="faq-item">
+            <button class="faq-question">
+                How long will my tour last?
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <p>All tours last 1.5 hours. This includes story reading (if applicable), interactives, and informational tour time. We will schedule your group for a full 2 hours to leave wiggle room in case of late arrival, restroom breaks, etc.</p>
             </div>
         </div>
-    </div>
-
-
+    
+        <div class="faq-item">
+            <button class="faq-question">
+                What time should I arrive?
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <p>Please arrive 15 minutes before your scheduled program to allow time for restroom use and check-in. Upon arrival, please check in with the front desk. If you are running late, please contact the museum at 301-864-6029.</p>
+            </div>
+        </div>
+    
+        <div class="faq-item">
+            <button class="faq-question">
+                Is there anywhere to eat at the museum?
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <p>There is currently no indoor eating area at the museum. We do offer the option of reserving our outdoor picnic area to allow students time to eat and have free play. In the case of inclement weather, there is no indoor eating alternative. Please be mindful that there is no food or drink allowed in the museum at any time. There are restaurants nearby in College Park on Route 1.</p>
+            </div>
+        </div>
+    
+        <div class="faq-item">
+            <button class="faq-question">
+                How many educators will be leading us?
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <p>We set up tours with a ratio of no more than 25-30 students to one educator (depending on age) in mind. Groups larger than this will be split up to ensure a healthy and safe learning environment for your group. One educator will lead each group.</p>
+            </div>
+        </div>
+    
+        <div class="faq-item">
+            <button class="faq-question">
+                Is there a museum store?
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <p>Yes! Our gift shop offers a wide array of toys, activities, books, apparel, and gifts for all ages. We do ask that students are chaperoned at all times in the gift shop and visit in small groups of 10 students or fewer to avoid any accidents.</p>
+            </div>
+        </div>
+    
+        <!-- Do's and Don'ts Section -->
+        <h3>Do's and Don'ts</h3>
+    
+        <div class="faq-item">
+            <button class="faq-question">
+                Do's
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <ul>
+                    <li>Stay with your group at all times.</li>
+                    <li>Keep a safe distance between you and the objects.</li>
+                    <li>Use quiet voices in the museum.</li>
+                    <li>Pack lunch to eat outside.</li>
+                    <li>Take photos in the gallery.</li>
+                    <li>Visit the Museum Store in small groups.</li>
+                    <li>Sketch and take notes with pencils.</li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="faq-item">
+            <button class="faq-question">
+                Don'ts
+                <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+                <ul>
+                    <li>Touch anything behind a barrier or rope.</li>
+                    <li>Run, push, or roughhouse in the museum.</li>
+                    <li>Eat, drink, or chew gum in the galleries.</li>
+                    <li>Lean on walls or cases.</li>
+                    <li>Carry large bags in the galleries.</li>
+                </ul>
+            </div>
+        </div>
+    </div>    
+    
 <footer>
     <p>&copy; 2024 College Park Aviation Museum. All Rights Reserved.</p>
 </footer>
@@ -264,24 +319,24 @@
         } else {
             chatbot.style.display = "none"; 
         }
-    }
-</script>
-<script>
-    // FAQ Dropdown Functionality
-    const faqQuestions = document.querySelectorAll(".faq-question");
+    } 
 
-    faqQuestions.forEach((question) => {
-        question.addEventListener("click", () => {
-            const answer = question.nextElementSibling;
+    // FAQ Toggle Functionality
+    document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', () => {
+            const answer = button.nextElementSibling;
+            const arrow = button.querySelector('.arrow');
 
-            // Toggle the display of the answer
+            // Toggle answer visibility
             if (answer.style.display === "block") {
                 answer.style.display = "none";
+                arrow.textContent = "▼"; // Collapse arrow
             } else {
                 answer.style.display = "block";
+                arrow.textContent = "▲"; // Expand arrow
             }
         });
     });
-</script>
+</script> 
 </body>
 </html>
