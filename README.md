@@ -1,19 +1,21 @@
 User Documentation for Aviation Booking System
-Table of Contents
-Introduction
-Accessing the System
-Using the Google Form for Event Booking
-Submitting a Booking Request
-Modifying a Booking
-Google Calendar Integration
-Viewing Bookings on the Calendar
-Survey Integration
-Chatbot Functionality
-Editing and Managing Form Data 
-Website Overview
-Firebase Hosting
-Apps Script  
-For Future Teams
+
+Table of Contents: 
+
+- Introduction
+- Accessing the System
+- Using the Google Form for Event Booking
+- Submitting a Booking Request
+- Modifying a Booking
+- Google Calendar Integration
+- Viewing Bookings on the Calendar
+- Survey Integration
+- Chatbot Functionality
+- Editing and Managing Form Data 
+- Website Overview
+- Firebase Hosting
+- Apps Script  
+- For Future Teams
 
 Aviation museum test account: 
 Username: available on request
