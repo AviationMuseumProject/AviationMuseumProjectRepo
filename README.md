@@ -189,3 +189,282 @@ Re-deploy Website: Regularly update and re-deploy the Firebase-hosted site to en
 
 
 This guide covers all the key functionalities of the scheduling system, provides step-by-step instructions for using it, and anticipates any common issues Kim or her team might face. Feel free to adjust it according to any specific nuances or additional features in your system.
+
+
+Aviation Booking System
+
+Table of Contents
+
+Introduction
+
+Accessing the System
+
+Using the Google Form for Event Booking
+
+Submitting a Booking Request
+
+Modifying a Booking
+
+Google Calendar Integration
+
+Viewing Bookings on the Calendar
+
+Survey Integration
+
+Chatbot Functionality
+
+Using Intents for Making Changes
+
+Editing and Managing Form Data
+
+Website Overview
+
+HTML Structure
+
+CSS Styling
+
+JavaScript Functionality
+
+Firebase Hosting
+
+Automating Communication with Google Apps Script
+
+How the Script Uses Form Questions
+
+Why This Is Helpful
+
+Recommendations for Future Teams
+
+1. Introduction
+
+Welcome to the Aviation Booking System for the College Park Aviation Museum. This system is designed to streamline event scheduling, manage visitor bookings efficiently, and enhance communication between your team and visitors. The system integrates:
+
+A Google Form for booking event requests.
+
+Google Calendar to track and manage bookings.
+
+Additional features, including automated email communication, surveys, and chatbot support.
+
+2. Accessing the System
+
+Google Form: Access the booking form via the provided link. It collects all necessary event information.
+
+Google Calendar: Automatically synced with bookings submitted via the form, allowing seamless event management.
+
+Use the following test account for exploring the system:
+
+Username: available on request
+
+Password: available on request
+
+3. Using the Google Form for Event Booking
+
+Submitting a Booking Request
+
+Open the Google Form via the provided link.
+
+Fill in the required fields:
+
+Preferred Event Date(s): Choose up to three preferred dates.
+
+Group Size: Enter the number of attendees.
+
+Additional Details: Include any special requests.
+
+Title I School Status: Indicate "Yes" or "No" (for scholarship programs).
+
+Scholarship Interest: Indicate your interest in a scholarship ("Yes" or "No").
+
+Do’s and Don’ts: Review and select event requirements.
+
+Submit the form. A confirmation email will be sent to your provided email address.
+
+Modifying a Booking
+
+If you need to make changes:
+
+Re-submit the form with updated information (this will overwrite the previous entry), or
+
+Contact the admin team for direct assistance.
+
+4. Google Calendar Integration
+
+Viewing Bookings on the Calendar
+
+Approved bookings will appear automatically on the Google Calendar, including:
+
+Event Name
+
+Group Size
+
+Date and Time
+
+Special Requests (if any)
+
+To view details:
+
+Open Google Calendar.
+
+Click on the event to view its specifics.
+
+5. Survey Integration
+
+A feedback survey will be sent to participants one day after their event. The survey helps gather input for improving future experiences.
+
+How to Access the Survey:
+
+Check your email inbox for the survey link.
+
+Complete and submit the survey with your feedback.
+
+6. Chatbot Functionality
+
+The system includes a chatbot to assist with frequently asked questions (FAQs) and booking-related queries. Features include:
+
+Answering general questions about events, bookings, and system functionality.
+
+Providing guidance on form submissions and calendar viewing.
+
+Using Intents for Making Changes
+
+To update chatbot responses:
+
+Identify the Intent: Find the relevant intent for the required change.
+
+Edit Training Phrases: Add or modify user input phrases (e.g., "update my booking").
+
+Modify Responses: Adjust the bot’s reply to match the new requirements.
+
+Save Changes: Apply updates by saving the intent.
+
+7. Editing and Managing Form Data
+
+All form submissions are stored in a Google Sheet for easy review and editing. To manage data:
+
+Open the Google Sheet linked to the form.
+
+Review, update, or add submissions as needed.
+
+8. Website Overview
+
+HTML Structure
+
+Header: Displays the museum name and navigation links.
+
+Google Calendar Integration: Embedded within an <iframe> tag for real-time updates.
+
+Booking Form: Redirects users to the Google Form.
+
+Chatbot Integration: Connected to Dialogflow API for interactive support.
+
+FAQ Section: Provides collapsible lists of common questions.
+
+CSS Styling
+
+Header: Custom fonts, colors, and alignment.
+
+Calendar and Form: Responsive layouts for all device types.
+
+Chatbot Design: Floating button with smooth animations.
+
+FAQ Section: Collapsible panels with hover effects.
+
+JavaScript Functionality
+
+Enables chatbot interactions.
+
+Handles FAQ toggle animations.
+
+Ensures seamless data validation and transitions.
+
+9. Firebase Hosting
+
+The website is hosted on Firebase for real-time updates and accessibility.
+
+Setup Process
+
+Create a Firebase Project: Log in to Firebase and create a project.
+
+Install Firebase CLI:
+
+npm install -g firebase-tools
+
+Initialize Hosting:
+
+firebase login
+firebase init
+
+Select "Hosting" during initialization.
+
+Specify the public directory (e.g., "public").
+
+Deploy the Website:
+
+firebase deploy
+
+A unique hosting URL will be provided for the website.
+
+10. Automating Communication with Google Apps Script
+
+What Happens When a Form is Submitted?
+
+Confirmation Email: Sent immediately, including event details.
+
+Event Creation: Automatically adds the event to Google Calendar.
+
+Reminder Email: Scheduled for two weeks before the event (or immediately if closer).
+
+Survey Email: Sent one day after the event for feedback.
+
+How the Script Uses Form Questions
+
+Form Question
+
+Purpose
+
+Event Name
+
+Title for the calendar event and emails.
+
+Date of Event
+
+Schedules the event in the calendar.
+
+Start/End Time
+
+Sets exact event timing.
+
+Description (Notes)
+
+Included in event details and emails.
+
+Contact Email
+
+Sends confirmation, reminder, and survey emails.
+
+Why This Is Helpful
+
+No Manual Work: Fully automated booking and communication process.
+
+Clear Communication: Users receive timely emails with relevant details.
+
+Calendar Updates: Prevents double bookings by updating the calendar instantly.
+
+Feedback Collection: Surveys improve the overall visitor experience.
+
+11. Recommendations for Future Teams
+
+To further improve the system:
+
+Chatbot Enhancements: Train the chatbot for better accuracy.
+
+Calendar Optimization: Add color-coding for event statuses (e.g., free, tentative, confirmed).
+
+Email Personalization: Use dynamic templates for customized communication.
+
+System Simplification: Streamline tools and processes to reduce complexity.
+
+Regular Updates: Re-deploy the website periodically to ensure smooth functionality.
+
+This README serves as a comprehensive guide for the Aviation Booking System. Feel free to modify it to reflect additional updates or changes in your repository!
+
