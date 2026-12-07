@@ -21,6 +21,7 @@
     - [How the Script Uses Form Questions](#how-the-script-uses-form-questions)
     - [Why This Is Helpful](#why-this-is-helpful)
 11. [Recommendations for Future Teams](#recommendations-for-future-teams)
+12. [Project Team](#project-team)
 
 ---
 
@@ -37,9 +38,7 @@ Welcome to the **Aviation Booking System** for the College Park Aviation Museum.
 - **Google Form**: Access the booking form via the provided link. It collects all necessary event information.
 - **Google Calendar**: Automatically synced with bookings submitted via the form, allowing seamless event management.
 
-Use the following test account for exploring the system:
-- **Username**: available on request  
-- **Password**: available on request
+A test account for exploring the system is available on request.
 
 ---
 
@@ -138,19 +137,19 @@ The website is hosted on Firebase for real-time updates and accessibility.
 2. **Install Firebase CLI**:
    ```bash
    npm install -g firebase-tools
-Initialize Hosting:
-
-firebase login
-firebase init
-
-- Select "Hosting" during initialization.
-- Specify the public directory (e.g., "public").
-
-Deploy the Website:
-
-firebase deploy
-
-- A unique hosting URL will be provided for the website.
+   ```
+3. **Initialize Hosting**:
+   ```bash
+   firebase login
+   firebase init
+   ```
+   - Select "Hosting" during initialization.
+   - Specify the public directory (e.g., "public").
+4. **Deploy the Website**:
+   ```bash
+   firebase deploy
+   ```
+   - A unique hosting URL will be provided for the website.
 
 --- 
   
@@ -186,6 +185,18 @@ To further improve the system:
 - Email Personalization: Use dynamic templates for customized communication.
 - System Simplification: Streamline tools and processes to reduce complexity.
 - Regular Updates: Re-deploy the website periodically to ensure smooth functionality.
+
+---
+
+## 12. Project Team
+
+Built in Fall 2024 for the College Park Aviation Museum by:
+
+- **Claude Willard** ([@claudewl](https://github.com/claudewl)) - Booking System Developer
+- [@myemenshwaCode123](https://github.com/myemenshwaCode123)
+- [@Evieslaps](https://github.com/Evieslaps)
+
+Most commits were pushed from teammates' accounts, so the commit history doesn't show each member's individual contributions.
 
 This README serves as a comprehensive guide for the Aviation Booking System. Feel free to modify it to reflect additional updates or changes in your repository!
 
